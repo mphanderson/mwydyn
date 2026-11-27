@@ -24,7 +24,7 @@ With contributions from:
 - Gwenllian Williams
 - Sarah Ragan
 
-If you use `mwydyn` please consider citing [Rigby et al. (2024)](https://ui.adsabs.harvard.edu/abs/2024MNRAS.528.1172R/abstract) and Anderson et al. (in prep).
+If you use `mwydyn` please consider citing [Rigby et al. (2024)](https://scixplorer.org/abs/2024MNRAS.528.1172R/abstract) and [Anderson et al. (2026)](https://scixplorer.org/abs/2026MNRAS.553g1985A/abstract).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12821279.svg)](https://doi.org/10.5281/zenodo.12821279)
 
@@ -98,7 +98,7 @@ Until this point, each spectrum has been treated independently. The **spatial re
 
 ### Demonstration:
 
-`mwydyn` is packaged with some small test N<sub>2</sub>H<sup>+</sup> (1-0) data cubes from ALMA (Anderson et al. in prep.) and NOEMA (Rigby et al. 2024) to demonstrate the functionality.
+`mwydyn` is packaged with some small test N<sub>2</sub>H<sup>+</sup> (1-0) data cubes from ALMA (Anderson et al. 2026) and NOEMA (Rigby et al. 2024) to demonstrate the functionality.
 We include `config_demo_alma.ini` and `config_demo_noema.ini` to demonstrate how `mwydyn` works on these cubes. Let's try fitting the ALMA cube:
 
 ```python
@@ -269,7 +269,7 @@ This figure is essentially a polished version of the example above. This shows t
 
 ### Application to ALMA data
 
-Here is another example figure showing the decomposition of SDC326.476+0.706, a hub-filament system observed with ALMA 12m+7m+TP, in N<sub>2</sub>H<sup>+</sup> (1-0), from Anderson et al. (in prep.). The observations were taken as mosaic of multiple pointings, completely mapping both the dense central regions of the hub to the outer filamentary structures.
+Here is another example figure showing the decomposition of SDC326.476+0.706, a hub-filament system observed with ALMA 12m+7m+TP, in N<sub>2</sub>H<sup>+</sup> (1-0), from Anderson et al. (2026). The observations were taken as mosaic of multiple pointings, completely mapping both the dense central regions of the hub to the outer filamentary structures.
 
 <p align="center">
 <img src="docs/SDC326.jpg" alt="" width="776"/>
